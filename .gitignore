@@ -1,0 +1,5 @@
+.idea/
+.firebender/
+*.db
+*.db-shm
+*.db-wal

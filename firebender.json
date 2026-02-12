@@ -1,0 +1,11 @@
+{
+  "project_name": "HarnessBench",
+  "planning_documents": [
+    "PLANNING.md",
+    "ENVIRONMENTS.md",
+    "scenarios/README.md",
+    "SCENARIO_PROPOSALS.md"
+  ],
+"rules": [],
+  "settings": {}
+}
